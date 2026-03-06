@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Team & Contacts | The Procopio Foundation</title>
+    <link rel="icon" href="www/favicon.ico?v=2">
+
+    <!-- Canonical -->
+  <link rel="canonical" href="https://procopio.info/historyprize/" />
+
+  <!-- Open Graph -->
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="The Procopio Foundation" />
+  <meta property="og:title" content="Teams & Contacts | The Procopio Foundation" />
+  <meta property="og:description" content="The Procopio Foundation contact page." />
+  <meta property="og:url" content="https://procopio.info/teamandcontacts/" />
+  <meta property="og:image" content="https://procopio.info/images/og-image-20260227.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+    <!-- Update this path if your folders differ -->
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header class="header" role="banner">
+      <div class="container nav">
+        <a class="brand" href="index.html" aria-label="The Procopio Foundation Home">
+          <!-- Update logo path if needed -->
+          <img class="brand-logo" src="../images/The-Procopio-Foundation-1.svg" alt="The Procopio Foundation" />
+        </a>
+
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <a href="/">Home</a>
+          <a href="/historyprize/">History Prize</a>
+          <a href="/supportedorganizations/">Supported Organizations</a>
+          <a href="/teamandcontacts/" aria-current="page">Team &amp; Contacts</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero hero-team" aria-label="Team and contacts hero">
+      <div class="hero-content">
+        <h1>Team &amp; Contacts</h1>
+      </div>
+      <div class="hero-caption">San Francisco Harbour</div>
+    </section>
+
+    <main id="main">
+      <!-- TEAM -->
+      <section class="activities" aria-label="Team">
+        <div class="container">
+          <h2 class="section-title">You can find us at</h2>
+      </section>
+
+      <!-- CONTACTS (centered green panel style) -->
+      <section class="history-box" aria-label="Contacts">
+        <div class="container">
+          <div class="history-panel">
+            <h3>Contact</h3>
+
+            <p class="history-entry">
+              <strong>General Inquiries</strong><br />
+              <a href="mailto:info@procopio.info">charles@procopio.info</a>
+            </p>
+
+            <p class="history-entry">
+              <strong>Mailing Address</strong><br />
+              1330 Avenue of the Americas, 23rd Floor<br />
+              New York, NY, 10019
+            </p>
+
+            <p class="history-entry">
+              <strong>Phone</strong><br />
+              <a href="tel:+1-917-268-8008">+1 (917) 268-8008</a>
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <a href="/">Home</a>
+          <a href="/historyprize/">History Prize</a>
+          <a href="/supportedorganizations/">Supported Organizations</a>
+          <a href="/teamandcontacts/" aria-current="page">Team &amp; Contacts</a>
+        </div>
+
+        <div class="footer-right">Copyright © 2026 The Procopio Foundation
+          <p>Site maintenance &amp; customization by Darwin Guillen</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Mobile nav toggle -->
+    <script>
+      (function () {
+        const btn = document.querySelector(".nav-toggle");
+        const nav = document.querySelector(".site-nav");
+        if (!btn || !nav) return;
+
+        btn.addEventListener("click", () => {
+          const isOpen = nav.classList.toggle("is-open");
+          btn.setAttribute("aria-expanded", String(isOpen));
+        });
+      })();
+    </script>
+  </body>
+</html>
