@@ -84,7 +84,18 @@ body {
   padding: 10px;
   cursor: pointer;
   line-height: 0;
-  color: inherit; /* uses white from .container.nav */
+  color: inherit; 
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 56px;
+  height: 56px;
+  background: transparent;
+  border: 2px solid rgba(255,255,255,0.8);
+  border-radius: 8px;
+  cursor: pointer;
+  line-height: 1;
+  padding: 0;
 }
 
 .nav-toggle:focus-visible {
@@ -96,8 +107,8 @@ body {
 .nav-toggle-bar {
   display: block;
   width: 28px;
-  height: 4px;
-  margin: 5px 0;
+  height: 2px;
+  margin: 3px 0;
   background: #ffffff;
   border-radius: 2px;
 }
@@ -108,6 +119,17 @@ body {
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 56px;
+    height: 56px;
+    background: transparent;
+    border: 2px solid rgba(255,255,255,0.8);
+    border-radius: 8px;
+    padding: 0;
+    margin-left: auto;
+    margin-right: 16px;
   }
 
   /* hide nav by default on mobile */
